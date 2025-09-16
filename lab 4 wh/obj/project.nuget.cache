@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "x4h+qeH8EYA=",
+  "success": true,
+  "projectFilePath": "C:\\Пузырь\\lab4\\lab 4 wh\\lab 4 wh.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Pc\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
